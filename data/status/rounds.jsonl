@@ -1,25 +1,3 @@
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Anthropic", "ok": true, "code": 200, "err": null, "ms": 81}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "OpenAI", "ok": true, "code": 200, "err": null, "ms": 92}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Discord", "ok": true, "code": 200, "err": null, "ms": 107}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Vercel", "ok": true, "code": 200, "err": null, "ms": 119}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "control: 1.1.1.1", "ok": true, "code": 200, "err": null, "ms": 128}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "GitHub", "ok": true, "code": 200, "err": null, "ms": 173}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Datadog", "ok": true, "code": 200, "err": null, "ms": 166}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Netlify", "ok": true, "code": 200, "err": null, "ms": 176}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Zoom", "ok": true, "code": 200, "err": null, "ms": 167}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Notion", "ok": true, "code": 200, "err": null, "ms": 188}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Cloudflare", "ok": true, "code": 200, "err": null, "ms": 212}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Linear", "ok": true, "code": 200, "err": null, "ms": 197}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Dropbox", "ok": true, "code": 200, "err": null, "ms": 222}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Sentry", "ok": true, "code": 200, "err": null, "ms": 230}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Docker", "ok": true, "code": 200, "err": null, "ms": 251}
-{"kind": "probe", "round": 1796942936, "seat": "github-azure", "vendor": "Atlassian", "ok": true, "code": 200, "err": null, "ms": 437}
-{"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "GitHub", "ok": true, "code": 200, "err": null, "ms": 22}
-{"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "Reddit", "ok": true, "code": 403, "err": null, "ms": 13}
-{"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "control: example.com", "ok": true, "code": 200, "err": null, "ms": 17}
-{"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "npm", "ok": true, "code": 200, "err": null, "ms": 32}
-{"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "Datadog", "ok": true, "code": 200, "err": null, "ms": 23}
-{"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "PyPI", "ok": true, "code": 200, "err": null, "ms": 38}
 {"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "Anthropic", "ok": true, "code": 200, "err": null, "ms": 29}
 {"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "Twilio", "ok": true, "code": 200, "err": null, "ms": 34}
 {"kind": "probe", "round": 1796943056, "seat": "github-azure", "vendor": "DigitalOcean", "ok": true, "code": 200, "err": null, "ms": 43}
@@ -5998,3 +5976,25 @@
 {"kind": "probe", "round": 1796975523, "seat": "github-azure", "vendor": "Dropbox", "ok": true, "code": 200, "err": null, "ms": 274}
 {"kind": "probe", "round": 1796975523, "seat": "github-azure", "vendor": "Sentry", "ok": true, "code": 200, "err": null, "ms": 274}
 {"kind": "probe", "round": 1796975523, "seat": "github-azure", "vendor": "Atlassian", "ok": true, "code": 200, "err": null, "ms": 383}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "npm", "ok": true, "code": 200, "err": null, "ms": 47}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "control: example.com", "ok": true, "code": 200, "err": null, "ms": 37}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "DigitalOcean", "ok": true, "code": 200, "err": null, "ms": 48}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "PyPI", "ok": true, "code": 200, "err": null, "ms": 60}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Anthropic", "ok": true, "code": 200, "err": null, "ms": 50}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Discord", "ok": true, "code": 200, "err": null, "ms": 77}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "GitHub", "ok": true, "code": 200, "err": null, "ms": 88}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "control: 1.1.1.1", "ok": true, "code": 200, "err": null, "ms": 74}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Reddit", "ok": true, "code": 403, "err": null, "ms": 89}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "OpenAI", "ok": true, "code": 200, "err": null, "ms": 95}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Cloudflare", "ok": true, "code": 200, "err": null, "ms": 111}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Vercel", "ok": true, "code": 200, "err": null, "ms": 110}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Docker", "ok": true, "code": 200, "err": null, "ms": 130}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Zoom", "ok": true, "code": 200, "err": null, "ms": 130}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Datadog", "ok": true, "code": 200, "err": null, "ms": 150}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Twilio", "ok": true, "code": 200, "err": null, "ms": 176}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Notion", "ok": true, "code": 200, "err": null, "ms": 245}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Dropbox", "ok": true, "code": 200, "err": null, "ms": 259}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Netlify", "ok": true, "code": 200, "err": null, "ms": 278}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Linear", "ok": true, "code": 200, "err": null, "ms": 278}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Sentry", "ok": true, "code": 200, "err": null, "ms": 345}
+{"kind": "probe", "round": 1796975643, "seat": "github-azure", "vendor": "Atlassian", "ok": true, "code": 200, "err": null, "ms": 630}
